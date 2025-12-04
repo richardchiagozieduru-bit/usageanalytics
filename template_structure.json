@@ -1,0 +1,3588 @@
+{
+  "cells": [
+    {
+      "cell": "B1",
+      "row": 1,
+      "col": 2,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "F1",
+      "row": 1,
+      "col": 6,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "H1",
+      "row": 1,
+      "col": 8,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "N1",
+      "row": 1,
+      "col": 14,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "Q1",
+      "row": 1,
+      "col": 17,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "B2",
+      "row": 2,
+      "col": 2,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "top",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "F2",
+      "row": 2,
+      "col": 6,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "H2",
+      "row": 2,
+      "col": 8,
+      "value": "FirstCentral NIGERIA - BILLING DETAILS - Subscribername",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 12.0,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "Q2",
+      "row": 2,
+      "col": 17,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "F3",
+      "row": 3,
+      "col": 6,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "H3",
+      "row": 3,
+      "col": 8,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "N3",
+      "row": 3,
+      "col": 14,
+      "value": "No 14 Sumbo Jibowu Street, Ikoyi, Lagos, Nigeria\nTel No:+234 (1) 453 4908, +234 (909) 114 1981\nwebsite:www.firstcentralcreditbureau.com\nEmail : info@firstcentralcreditbureau.com",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 6.0,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "Q3",
+      "row": 3,
+      "col": 17,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "B4",
+      "row": 4,
+      "col": 2,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "F5",
+      "row": 5,
+      "col": 6,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "H5",
+      "row": 5,
+      "col": 8,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "N5",
+      "row": 5,
+      "col": 14,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "Q5",
+      "row": 5,
+      "col": 17,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "B6",
+      "row": 6,
+      "col": 2,
+      "value": "Report Generated for Records Between 01/01/2025 and 31/01/2025",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.0,
+        "bold": false,
+        "italic": true,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "B8",
+      "row": 8,
+      "col": 2,
+      "value": "Summary Bills",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 12.0,
+        "bold": true,
+        "italic": false,
+        "color": "FFF0720C"
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": "thin",
+        "bottom": null
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "I8",
+      "row": 8,
+      "col": 9,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": false,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "B9",
+      "row": 9,
+      "col": 2,
+      "value": "This section includes the billing details and a summary of all enquiries below",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": true,
+        "color": "FFF0720C"
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": null,
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "B11",
+      "row": 11,
+      "col": 2,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": "thin",
+        "right": "thin",
+        "top": "thin",
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "I11",
+      "row": 11,
+      "col": 9,
+      "value": "Quantity",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": "thin",
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "M11",
+      "row": 11,
+      "col": 13,
+      "value": "Rate",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": "thin",
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "P11",
+      "row": 11,
+      "col": 16,
+      "value": "Amount",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": "thin",
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "B12",
+      "row": 12,
+      "col": 2,
+      "value": "Total Bill for Consumer Snap Check",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": "thin",
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "I12",
+      "row": 12,
+      "col": 9,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "M12",
+      "row": 12,
+      "col": 13,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "P12",
+      "row": 12,
+      "col": 16,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "B13",
+      "row": 13,
+      "col": 2,
+      "value": "Total Bill for Consumer Basic Trace",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": "thin",
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "I13",
+      "row": 13,
+      "col": 9,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "M13",
+      "row": 13,
+      "col": 13,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "P13",
+      "row": 13,
+      "col": 16,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "B14",
+      "row": 14,
+      "col": 2,
+      "value": "Total Bill for Consumer Basic Credit",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": "thin",
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "I14",
+      "row": 14,
+      "col": 9,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "M14",
+      "row": 14,
+      "col": 13,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "P14",
+      "row": 14,
+      "col": 16,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "B15",
+      "row": 15,
+      "col": 2,
+      "value": "Total Bill for Consumer Detailed Credit",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": "thin",
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "I15",
+      "row": 15,
+      "col": 9,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "M15",
+      "row": 15,
+      "col": 13,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "P15",
+      "row": 15,
+      "col": 16,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "B16",
+      "row": 16,
+      "col": 2,
+      "value": "Total Bill for X-SCore Consumer Detailed Credit",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": "thin",
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "I16",
+      "row": 16,
+      "col": 9,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "M16",
+      "row": 16,
+      "col": 13,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "P16",
+      "row": 16,
+      "col": 16,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "B17",
+      "row": 17,
+      "col": 2,
+      "value": "Total Bill for Commercial Basic Trace",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": "thin",
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "I17",
+      "row": 17,
+      "col": 9,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "M17",
+      "row": 17,
+      "col": 13,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "P17",
+      "row": 17,
+      "col": 16,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "B18",
+      "row": 18,
+      "col": 2,
+      "value": "Total Bill for Commercial detailed Credit",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": "thin",
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "I18",
+      "row": 18,
+      "col": 9,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "M18",
+      "row": 18,
+      "col": 13,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "P18",
+      "row": 18,
+      "col": 16,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "m/d/yy h:mm"
+    },
+    {
+      "cell": "B19",
+      "row": 19,
+      "col": 2,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": "thin",
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "I19",
+      "row": 19,
+      "col": 9,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "M19",
+      "row": 19,
+      "col": 13,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "P19",
+      "row": 19,
+      "col": 16,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "B20",
+      "row": 20,
+      "col": 2,
+      "value": "Total Bill for Enquiry Report",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": "thin",
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "I20",
+      "row": 20,
+      "col": 9,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "M20",
+      "row": 20,
+      "col": 13,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "P20",
+      "row": 20,
+      "col": 16,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "B21",
+      "row": 21,
+      "col": 2,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": "thin",
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "I21",
+      "row": 21,
+      "col": 9,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "M21",
+      "row": 21,
+      "col": 13,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "P21",
+      "row": 21,
+      "col": 16,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "B22",
+      "row": 22,
+      "col": 2,
+      "value": "Total Bill for Consumer Dud Cheque",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": "thin",
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "I22",
+      "row": 22,
+      "col": 9,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "M22",
+      "row": 22,
+      "col": 13,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "P22",
+      "row": 22,
+      "col": 16,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "B23",
+      "row": 23,
+      "col": 2,
+      "value": "Total Bill for Commercial Dud Cheque",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": "thin",
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "I23",
+      "row": 23,
+      "col": 9,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "M23",
+      "row": 23,
+      "col": 13,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "P23",
+      "row": 23,
+      "col": 16,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "B24",
+      "row": 24,
+      "col": 2,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": "thin",
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "I24",
+      "row": 24,
+      "col": 9,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "M24",
+      "row": 24,
+      "col": 13,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "P24",
+      "row": 24,
+      "col": 16,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "B25",
+      "row": 25,
+      "col": 2,
+      "value": "Total Bill for Director Basic Report",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": "thin",
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "I25",
+      "row": 25,
+      "col": 9,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "M25",
+      "row": 25,
+      "col": 13,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "P25",
+      "row": 25,
+      "col": 16,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "B26",
+      "row": 26,
+      "col": 2,
+      "value": "Total Bill for Director Detailed Report",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": "thin",
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "I26",
+      "row": 26,
+      "col": 9,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "M26",
+      "row": 26,
+      "col": 13,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "P26",
+      "row": 26,
+      "col": 16,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "B27",
+      "row": 27,
+      "col": 2,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": "thin",
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "I27",
+      "row": 27,
+      "col": 9,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "M27",
+      "row": 27,
+      "col": 13,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "P27",
+      "row": 27,
+      "col": 16,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "B28",
+      "row": 28,
+      "col": 2,
+      "value": "Total for All Reports",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": "thin",
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "I28",
+      "row": 28,
+      "col": 9,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "M28",
+      "row": 28,
+      "col": 13,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "P28",
+      "row": 28,
+      "col": 16,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "double",
+        "top": null,
+        "bottom": "double"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "B29",
+      "row": 29,
+      "col": 2,
+      "value": "7.50% Vat",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": "thin",
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "I29",
+      "row": 29,
+      "col": 9,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "M29",
+      "row": 29,
+      "col": 13,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "P29",
+      "row": 29,
+      "col": 16,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "B30",
+      "row": 30,
+      "col": 2,
+      "value": "Amount Due",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": "thin",
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "I30",
+      "row": 30,
+      "col": 9,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "M30",
+      "row": 30,
+      "col": 13,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF808080"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "P30",
+      "row": 30,
+      "col": 16,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "double",
+        "top": null,
+        "bottom": "double"
+      },
+      "number_format": "@"
+    },
+    {
+      "cell": "B32",
+      "row": 32,
+      "col": 2,
+      "value": "Productname",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 12.0,
+        "bold": true,
+        "italic": false,
+        "color": "FFF0720C"
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": "thin",
+        "bottom": null
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "I32",
+      "row": 32,
+      "col": 9,
+      "value": "",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": false,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "B33",
+      "row": 33,
+      "col": 2,
+      "value": "This section includes the enquiries for the Productname",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": true,
+        "color": "FFF0720C"
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": null,
+        "fg_color": "FFFFFFFF",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "B35",
+      "row": 35,
+      "col": 2,
+      "value": "Serial\nNumber",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.0,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": "thin",
+        "right": "thin",
+        "top": "thin",
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "C35",
+      "row": 35,
+      "col": 3,
+      "value": "Branch ID",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.0,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": "thin",
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "D35",
+      "row": 35,
+      "col": 4,
+      "value": "Unique Tracking Number",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.0,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": "thin",
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "E35",
+      "row": 35,
+      "col": 5,
+      "value": "Subscriber Name",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": "thin",
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "G35",
+      "row": 35,
+      "col": 7,
+      "value": "System User",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": "thin",
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "J35",
+      "row": 35,
+      "col": 10,
+      "value": "Subscriber enquiry \nDate",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": "thin",
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "K35",
+      "row": 35,
+      "col": 11,
+      "value": "Product",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": "thin",
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "L35",
+      "row": 35,
+      "col": 12,
+      "value": "Details Viewed \nDate",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": "thin",
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    },
+    {
+      "cell": "O35",
+      "row": 35,
+      "col": 15,
+      "value": "Search Output",
+      "font": {
+        "name": "Trebuchet MS",
+        "size": 8.25,
+        "bold": true,
+        "italic": false,
+        "color": "FF504C65"
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": true
+      },
+      "fill": {
+        "pattern": "solid",
+        "fg_color": "FFF5F5F5",
+        "bg_color": "00000000"
+      },
+      "border": {
+        "left": null,
+        "right": "thin",
+        "top": "thin",
+        "bottom": "thin"
+      },
+      "number_format": "General"
+    }
+  ],
+  "merged_cells": [
+    "I14:L14",
+    "P20:Q20",
+    "B24:H24",
+    "L35:N35",
+    "M12:O12",
+    "B33:Q33",
+    "P22:Q22",
+    "M21:O21",
+    "B32:H32",
+    "B26:H26",
+    "B16:H16",
+    "B25:H25",
+    "M24:O24",
+    "I26:L26",
+    "B18:H18",
+    "B27:H27",
+    "I16:L16",
+    "I25:L25",
+    "P13:Q13",
+    "B11:H11",
+    "B1:E1",
+    "I18:L18",
+    "P15:Q15",
+    "P24:Q24",
+    "Q3:Q4",
+    "B29:H29",
+    "H3:M4",
+    "M20:O20",
+    "M11:O11",
+    "P26:Q26",
+    "I32:Q32",
+    "M22:O22",
+    "I20:L20",
+    "P25:Q25",
+    "I29:L29",
+    "B15:H15",
+    "B6:Q6",
+    "B2:E3",
+    "M15:O15",
+    "M28:O28",
+    "I13:L13",
+    "F5:G5",
+    "I8:Q8",
+    "P11:Q11",
+    "I15:L15",
+    "M26:O26",
+    "N3:P4",
+    "M29:O29",
+    "M14:O14",
+    "M23:O23",
+    "P28:Q28",
+    "B8:H8",
+    "F3:G4",
+    "H1:M1",
+    "B17:H17",
+    "P30:Q30",
+    "B4:E5",
+    "P14:Q14",
+    "I24:L24",
+    "B19:H19",
+    "B28:H28",
+    "I17:L17",
+    "O35:Q35",
+    "B9:Q9",
+    "B30:H30",
+    "N1:P1",
+    "M25:O25",
+    "I19:L19",
+    "B20:H20",
+    "H2:P2",
+    "M30:O30",
+    "I30:L30",
+    "M17:O17",
+    "P27:Q27",
+    "I11:L11",
+    "F2:G2",
+    "P17:Q17",
+    "M19:O19",
+    "H5:M5",
+    "B21:H21",
+    "P19:Q19",
+    "B23:H23",
+    "P12:Q12",
+    "B13:H13",
+    "I21:L21",
+    "F1:G1",
+    "I23:L23",
+    "P29:Q29",
+    "N5:P5",
+    "M13:O13",
+    "M16:O16",
+    "E35:F35",
+    "M27:O27",
+    "P21:Q21",
+    "M18:O18",
+    "G35:I35",
+    "P23:Q23",
+    "I27:L27",
+    "B22:H22",
+    "P16:Q16",
+    "B12:H12",
+    "P18:Q18",
+    "I22:L22",
+    "I28:L28",
+    "B14:H14",
+    "I12:L12"
+  ],
+  "column_widths": {
+    "1": 1.44140625,
+    "2": 6.109375,
+    "3": 6.33203125,
+    "4": 15.5546875,
+    "5": 4.6640625,
+    "6": 9.0,
+    "7": 1.88671875,
+    "8": 8.33203125,
+    "9": 4.33203125,
+    "10": 15.0,
+    "11": 19.0,
+    "12": 4.88671875,
+    "13": 10.109375,
+    "14": 3.5546875,
+    "15": 10.109375,
+    "16": 18.88671875,
+    "17": 4.88671875
+  },
+  "row_heights": {
+    "1": 7.5,
+    "2": 29.25,
+    "3": 10.5,
+    "4": 22.5,
+    "5": 6.0,
+    "6": 21.75,
+    "7": 6.0,
+    "8": 21.75,
+    "9": 14.25,
+    "10": 3.75,
+    "11": 18.0,
+    "12": 18.0,
+    "13": 18.0,
+    "14": 18.0,
+    "15": 18.0,
+    "16": 18.0,
+    "17": 18.0,
+    "18": 18.0,
+    "19": 18.0,
+    "20": 18.0,
+    "21": 18.0,
+    "22": 18.0,
+    "23": 18.0,
+    "24": 18.0,
+    "25": 18.0,
+    "26": 18.0,
+    "27": 18.0,
+    "28": 18.0,
+    "29": 18.0,
+    "30": 18.0,
+    "31": 6.75,
+    "32": 21.75,
+    "33": 14.25,
+    "34": 3.75,
+    "35": 30.0
+  }
+}

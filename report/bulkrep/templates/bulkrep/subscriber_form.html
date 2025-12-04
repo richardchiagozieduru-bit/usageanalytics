@@ -1,0 +1,74 @@
+{% extends 'bulkrep/base.html' %}
+{% block title %}{{ title }}{% endblock %}
+{% block extra_css %}
+<style>
+  body { background: linear-gradient(135deg, #c9cfe7 0%, #e6cdff 100%); }
+  .card { border-radius: 18px; }
+  .card-header { border-radius: 18px 18px 0 0; }
+</style>
+{% endblock %}
+{% block content %}
+<div class="d-flex justify-content-center align-items-center" style="min-height: 70vh;">
+  <div class="card shadow-sm border-0" style="max-width: 800px; width: 100%;">
+    <div class="card-header text-white" style="background: linear-gradient(135deg, #8ed2fc 0%, #f8c87f 100%);">
+      <h5 class="mb-0">{{ title }}</h5>
+    </div>
+    <div class="card-body p-4">
+      <form method="post" class="needs-validation" novalidate>
+        {% csrf_token %}
+        <div class="row g-3">
+          <div class="col-md-6">
+            {{ form.name.label_tag }}
+            <div class="input-group">
+              <span class="input-group-text"><i class="fas fa-building"></i></span>
+              {% if form.instance.pk %}
+                <input type="text" class="form-control" value="{{ form.instance.name }}" disabled>
+              {% else %}
+                {{ form.name }}
+              {% endif %}
+            </div>
+            {% if form.instance.pk %}
+            <div class="form-text text-muted"><small>Subscriber name is read-only.</small></div>
+            {% endif %}
+          </div>
+          {% if subscriber %}
+          <div class="col-md-6">
+            <label class="form-label">Status</label>
+            <div class="input-group">
+              <span class="input-group-text"><i class="fas fa-flag"></i></span>
+              <input type="text" class="form-control" value="{{ subscriber.get_status_display }}" disabled>
+            </div>
+            <div class="form-text text-muted"><small>Status is automatically updated based on usage (Inactive if no usage &gt; 2 months).</small></div>
+          </div>
+          {% endif %}
+          <div class="col-md-6">
+            {{ form.contact_person.label_tag }}
+            <div class="input-group">
+              <span class="input-group-text"><i class="fas fa-user"></i></span>
+              {{ form.contact_person }}
+            </div>
+          </div>
+          <div class="col-md-6">
+            {{ form.email.label_tag }}
+            <div class="input-group">
+              <span class="input-group-text"><i class="fas fa-envelope"></i></span>
+              {{ form.email }}
+            </div>
+          </div>
+          <div class="col-md-6">
+            {{ form.phone_number.label_tag }}
+            <div class="input-group">
+              <span class="input-group-text"><i class="fas fa-phone"></i></span>
+              {{ form.phone_number }}
+            </div>
+          </div>
+        </div>
+        <div class="mt-3 d-flex gap-2">
+          <button class="btn btn-primary" type="submit"><i class="fas fa-save me-1"></i>Save</button>
+          <a class="btn btn-outline-secondary" href="{% url 'bulkrep:my_subscribers' %}">Cancel</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}

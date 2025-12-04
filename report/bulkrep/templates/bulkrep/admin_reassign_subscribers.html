@@ -1,0 +1,55 @@
+{% extends 'bulkrep/base.html' %}
+{% block title %}Reassign Subscribers{% endblock %}
+{% block extra_css %}
+<style>
+  body { background: linear-gradient(135deg, #c9cfe7 0%, #e6cdff 100%); }
+  .card { border-radius: 18px; }
+  .card-header { border-radius: 18px 18px 0 0; }
+  .table thead th { white-space: nowrap; }
+</style>
+{% endblock %}
+{% block content %}
+<div class="card shadow-sm border-0">
+  <div class="card-header text-white d-flex justify-content-between align-items-center" style="background: linear-gradient(135deg, #c9cfe7 0%, #e6cdff 100%);">
+    <h5 class="mb-0">Reassign Subscribers</h5>
+  </div>
+  <div class="card-body p-0">
+    <div class="table-responsive">
+      <table class="table table-hover align-middle mb-0">
+        <thead>
+          <tr>
+            <th>Subscriber</th>
+            <th>Current Manager</th>
+            <th>Assign To</th>
+            <th class="text-end">Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for s in subscribers %}
+          <tr>
+            <td>{{ s.name }}</td>
+            <td>{% if s.managed_by %}{{ s.managed_by.username }}{% else %}Unassigned{% endif %}</td>
+            <td>
+              <form method="post" class="d-flex align-items-center gap-2">
+                {% csrf_token %}
+                <input type="hidden" name="subscriber_id" value="{{ s.pk }}">
+                <select name="user_id" class="form-select">
+                  <option value="">Unassigned</option>
+                  {% for u in managers %}
+                    <option value="{{ u.id }}" {% if s.managed_by and s.managed_by.id == u.id %}selected{% endif %}>{{ u.username }}</option>
+                  {% endfor %}
+                </select>
+                <button type="submit" class="btn btn-primary">Save</button>
+              </form>
+            </td>
+            <td class="text-end">
+              
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+{% endblock %}
